@@ -1,0 +1,63 @@
+{
+  "frames": {
+    "enemy_hard": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 57,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 57,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "enemy_easy": {
+      "frame": {
+        "x": 63,
+        "y": 2,
+        "w": 48,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 13,
+        "w": 48,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "enemies.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 113,
+      "h": 52
+    },
+    "scale": 1
+  }
+}
